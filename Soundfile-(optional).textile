@@ -1,0 +1,6 @@
+U can add a sound file into your DoW2TLS_SIC(k)Click.exe directory.
+Rename any WAV file into " *WAAAGH.wav* " and it will play on round start and after video after round 19 at start 20.
+
+Q: Where can I find Warhammer 40.000 WAV files?
+A: You can find many Warhammer 40.000 WAV files into the "W10k Kill Team" game folder. 
+* __Example: ..\Steam\SteamApps\common\W40K Kill Team\audio\<--RACE OF UR CHOICE-->\__
