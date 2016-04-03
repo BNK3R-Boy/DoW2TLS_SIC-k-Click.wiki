@@ -1,4 +1,6 @@
-*Prepairings*
+*Welcome to the DoW2TLS SIC(k)Click wiki!*
+
+__Prepairings__
 
 go into your steam libery
 Right-click on "Warhammer 40,000: Dawn of War II: Retribution" or "Warhammer 40,000: Dawn of War II: The Last Standalone" under the Library in Steam and select Properties.
@@ -8,7 +10,7 @@ Close the game's Properties window and launch DoW2TLS_SIC(k)Click.exe
 All done!
 
 
-*Keys:*
+__Keys:__
 
 * 1-7 = Abillitys
 * qwert = Control bar
